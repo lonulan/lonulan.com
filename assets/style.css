@@ -12,7 +12,7 @@ footer{padding-block:40px;color:var(--soft);font-size:15px;display:flex;flex-wra
 .hero h1{line-height:0}.hero img{width:min(300px,64vw)}
 .app{display:grid;grid-template-columns:1fr 280px;gap:clamp(28px,6vw,72px);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,56px)}
 .app .icon{width:76px;border-radius:18px;display:block}
-.app h2{font-size:38px;margin:18px 0 10px}.app p{margin:0 0 14px}.app [lang=en]{color:var(--soft)}
+.app h2{font-size:38px;margin:18px 0 10px}.app p{margin:0 0 14px}.app .soft{color:var(--soft)}
 .app .shot{border-radius:22px;border:1px solid var(--line);display:block;width:100%}
 .doc{max-width:720px;padding-block:32px 16px}
 .doc .logo{width:120px;display:block}
